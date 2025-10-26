@@ -1,0 +1,44 @@
+<html>
+	<head>
+   <title>Skin Care Scan</title>
+ </head>
+  <body>
+  <script src="popup.js"></script>
+	<center>
+    <h1>Skin Care Scan</h1>
+	<div id="myimg">
+	<img align="center" src="skinCare.png" alt="Skin Care Scan" style="width:50px;height:60px;"><br>
+	</div>
+	</center>
+    
+	<div name="skinCare" id="skinCare" style="display:block">
+		<form>
+		  <label for="stype">Skin Type:</label>
+		  <select name="stype" id="stype">
+			  <option value="">Please choose an option</option>
+			  <option value="oily">Oily</option>
+			  <option value="dry">Dry</option>
+			  <option value="sensitive">Sensitive</option>
+			</select>
+			<br>
+		  <label for="sex">Any Allegic Ingrediant:</label>
+		  <select name="sex" id="sex" multiple>
+		   <option value="">Please choose an option</option>
+			  <option value="male">Essential Oil</option>
+			  <option value="female">Cinnamon Extract</option>
+			  <option value="na">N/A</option>
+			</select>
+			<br>
+		  <label for="lname">Age:</label>
+		  <input type="text" id="age" name="age" size="20">
+		  <br>
+		 <button id="myButton">save</button>
+		</form>
+	</div>
+	<div id="finalMsg" style="display:none">
+		Thank you. Your skin Details are stored for better Recommendation.<br>
+		if you want edit click here <button id="myEdit">Edit</button>
+	</div>
+  </body>
+</html>
+

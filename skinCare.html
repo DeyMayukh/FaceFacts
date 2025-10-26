@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-skinCare-uid="POPUP">
+	<head>
+		<meta charset="utf8"/>
+		<title>FACE FACTS</title>
+		<script src="./popup.js"></script>
+		<link rel="stylesheet" type="text/css" href="./popup.css">
+	</head>
+	<body style="width=400px;height=300px">
+		<center>
+			<h1>FACE FACTS</h1>
+			<div id="myimg">
+				<img align="center" src="images/icon.png" alt="FACE FACTS" style="width:50px;height:60px;"><br>
+			</div>
+		</center>
+		<div name="skinCare" id="skinCare" style="display:block">
+			<form>
+				<h2>My Details:</h2>
+				<table>
+					<tr>
+						<td>
+							<label for="stype">My Skin Type:</label>
+						</td>
+						<td>
+							<select name="stype" id="stype">
+								  <option value="">Please choose an option</option>
+								  <option value="oily">Oily</option>
+								  <option value="dry">Dry</option>
+								  <option value="sensitive">Sensitive</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="stype">My Skin Condition:</label>
+						</td>
+						<td>
+							<select name="scond" id="scond">
+								<option value="">Please choose an option</option>
+								<option value="acne">Acne</option>
+								<option value="ecsema">Eczema</option>
+								<option value="psoriasis">Psoriasis</option>
+								<option value="rosacea">Rosacea</option>
+								<option value="dermatitis">Dermatitis</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="stype">My Hair Type:</label>
+						</td>
+						<td>
+							<select name="htype" id="htype">
+								<option value="">Please choose an option</option>
+								<option value="shair">Straight Hair</option>
+								<option value="whair">Wavy Hair </option>
+								<option value="cuhair">Curly Hair</option>
+								<option value="cohair">Coily Hair</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="allergicte">My Allergic Ingredients:</label>
+						</td>
+						<td>
+							<select name="allergic" id="allergic" multiple>
+							<option value="">Please choose an option</option>
+							<option value="eoil">Essential Oil</option>
+							<option value="cext">Cinnamon Extract</option>
+							<option value="na">N/A</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="lname">Age:</label>
+						</td>
+						<td>
+							<input type="text" id="age" name="age" size="20">
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<center><button id="mysave">Save</button><button id="mycancel">Cancel</button></center>
+						</td>
+					</tr>
+				 </table>
+			</form>
+		</div>
+	<div id="finalMsg" style="display:none">
+		Thank you. Your skin Details are stored for better Recommendation.<br>
+		if you want edit click here <br> 
+		<table><tr>
+		<td colspan="2"><center><button id="myEdit">Edit</button><button id="myclose">Close</button></center></td>
+		</tr></table>
+	</div>
+  </body>
+</html>
+
